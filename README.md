@@ -1,5 +1,12 @@
 # RepoSafe MCP
 
+![License: MIT](https://img.shields.io/badge/License-MIT-1473B9?style=for-the-badge)
+![Security: Repository audit](https://img.shields.io/badge/Security-Repository%20audit-7157D9?style=for-the-badge)
+![Scanner: Local first](https://img.shields.io/badge/Scanner-Local%20first-2D9B57?style=for-the-badge)
+![Node.js: 22+](https://img.shields.io/badge/Node.js-22%2B-43853D?style=for-the-badge)
+![Status: Source candidate](https://img.shields.io/badge/Status-Source%20candidate-D89513?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/VladTepes84/RepoSafe-MCP?style=for-the-badge)
+
 **Audit local Git repositories and public GitHub code before publication.** RepoSafe identifies possible credentials, internal references, readiness gaps and (for local Git roots) bounded Git history. The scan runs locally and shows severity, file, reason and recommended action, **never matched secret values or source snippets**.
 
 **Node.js 22+**, npm, Git for local history checks · macOS / Linux / Windows · MIT · no account, paid plan, AI key or hosted scanner. **Source candidate v1.0.0**: not yet released to npm, not tagged or signed. Findings are aids to manual review, **not a safety certificate**.
